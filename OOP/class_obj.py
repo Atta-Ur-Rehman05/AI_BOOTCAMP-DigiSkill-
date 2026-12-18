@@ -56,3 +56,45 @@ if __name__ == "__main__":
 
 
     # accessing object attributes and methods using dot notation
+
+
+
+    # getter and setters
+    
+
+    # getter : it is a method that is used to access the value of an attribute of an object.
+    #  It is defined using the @property decorator and it returns the value of the attribute.
+
+    # setter : it is a method that is used to set the value of an attribute of an object.
+    #  It is defined using the @attribute_name.setter decorator and it takes the value to be set as an argument.        
+# example with code 
+
+class Person:
+    def __init__(self, name, age):
+        self._name = name  # private attribute
+        self._age = age    # private attribute
+
+    @property
+    def name(self):  # getter method for name
+        return self._name
+
+    @name.setter
+    def name(self, value):  # setter method for name
+        if isinstance(value, str) and value.strip():
+            self._name = value
+        else:
+            raise ValueError("Name must be a non-empty string.")
+
+    @property
+    def age(self):  # getter method for age
+        return self._age
+
+    @age.setter
+    def age(self, value):  # setter method for age
+        if isinstance(value, int) and value >= 0:
+            self._age = value
+        else:
+            raise ValueError("Age must be a non-negative integer.") 
+
+        
+

@@ -1,0 +1,13 @@
+[
+    {
+        "student_id": "S001",
+        "name": "Alice",
+        "age": 20,
+        "email": "a@x.com",
+        "department": "CS",
+        "semester": "Fall",
+        "marks": {
+            "Math": 85
+        }
+    }
+]

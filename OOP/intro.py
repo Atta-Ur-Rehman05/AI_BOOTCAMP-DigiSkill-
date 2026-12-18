@@ -48,3 +48,7 @@ class Car:
 
     def stop(self):
         print("Car is stopping...")
+
+
+
+# this files includes the code of encapsulation and abstraction in object oriented programming.
